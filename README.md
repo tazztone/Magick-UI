@@ -53,14 +53,25 @@ This is a single-file React component structure aimed at portability.
 
 ### Running Locally
 1. Clone the repository.
-2. Open `app.jsx` in your React project.
-3. Ensure you have the necessary dependencies installed:
-
+2. Install dependencies:
 ```bash
-npm install react react-dom lucide-react
+npm install
+```
+3. Run the development server:
+```bash
+npm run dev
 ```
 
-4. Run your development server (e.g., `npm run dev` if using Vite).
+### Production Build & Preview
+To test the production build locally:
+1. Build the project:
+```bash
+npm run build
+```
+2. Preview the build:
+```bash
+npm run preview
+```
 
 > **Note**: JSZip is currently loaded via CDN for simplicity in this version.
 
